@@ -1,0 +1,9 @@
+# 実行時データ (モデル重みキャッシュ・生成物) は .gitkeep と README だけ追跡する
+data/**
+!data/README.md
+!data/hf/
+!data/hf/.gitkeep
+!data/outputs/
+!data/outputs/.gitkeep
+
+*.log
